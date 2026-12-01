@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burguer Lab | Seu Pedido & Pagamento</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="carrinho.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">BURGUER LAB <span>ARTESANAL</span></a>
+        <a href="cardapio.html" class="back-btn">← Continuar Comprando</a>
+    </header>
+
+    <main class="cart-container">
+        <h1>SEU PEDIDO</h1>
+
+        <!-- 1. LISTA DOS PRODUTOS SELECIONADOS -->
+        <div id="cart-items-list" class="cart-items-list"></div>
+
+        <!-- 2. FORMULÁRIO + PAGAMENTO + TOTAL -->
+        <div id="checkout-area" class="checkout-box">
+            <div class="cart-summary">
+                <div class="total-row">
+                    <span>Total do Pedido:</span>
+                    <strong id="cart-total">R$ 0,00</strong>
+                </div>
+                <button type="button" id="clear-cart-btn" class="btn-secondary">Esvaziar Carrinho</button>
+            </div>
+
+            <form id="order-form" class="order-form">
+                <h2>DADOS DE ENTREGA & PAGAMENTO</h2>
+
+                <div class="input-group">
+                    <label for="customer-name">Seu Nome</label>
+                    <input type="text" id="customer-name" placeholder="Ex: Fenando" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="customer-phone">WhatsApp / Telefone</label>
+                    <input type="tel" id="customer-phone" placeholder="(21) 99999-9999" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="customer-address">Endereço Completo</label>
+                    <input type="text" id="customer-address" placeholder="Rua, número, bairro e complemento" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="payment-method">Forma de Pagamento</label>
+                    <select id="payment-method" required>
+                        <option value="">Selecione como deseja pagar...</option>
+                        <option value="PIX">PIX (Aprovação imediata)</option>
+                        <option value="Cartão de Crédito">Cartão de Crédito (Maquininha na entrega)</option>
+                        <option value="Cartão de Débito">Cartão de Débito (Maquininha na entrega)</option>
+                        <option value="Dinheiro">Dinheiro</option>
+                    </select>
+                </div>
+
+                <div class="input-group" id="change-group" style="display: none;">
+                    <label for="change-for">Troco para quanto?</label>
+                    <input type="text" id="change-for" placeholder="Ex: R$ 100,00 ou Não precisa">
+                </div>
+
+                <div class="input-group">
+                    <label for="order-notes">Observações (opcional)</label>
+                    <input type="text" id="order-notes" placeholder="Ex: Tirar cebola, ponto da carne, etc.">
+                </div>
+
+                <button type="submit" class="btn-primary btn-submit">Confirmar Pedido →</button>
+            </form>
+        </div>
+
+        <!-- 3. MENSAGEM DE PEDIDO CONFIRMADO -->
+        <div id="order-success" class="order-success" style="display: none;">
+            <div class="success-badge">✓</div>
+            <h2>PEDIDO CONFIRMADO!</h2>
+            <p id="order-summary-msg"></p>
+            <a href="index.html" class="btn-primary">Voltar ao Início</a>
+        </div>
+    </main>
+
+    <script src="carrinho.js"></script>
+</body>
+</html>

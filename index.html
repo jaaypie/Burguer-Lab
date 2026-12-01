@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burguer Lab | Cardápio Digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Orbitron:wght@700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">BURGUER LAB <span>ARTESANAL</span></div>
+
+     <nav>
+        <ul>
+          <li><a href="cardapio.html">Cardápio</a></li>
+          <li><a href="combos.html">Combos</a></li>
+          <li><a href="bebidas.html">Bebidas</a></li>
+          <li><a href="destaques.html">Destaques</a></li>
+        </ul>
+     </nav>
+
+        <!-- Ícone de carrinho com contador dinâmico -->
+       <!-- Troque a <div class="cart-box"> no header por este link <a> -->
+    <a href="carrinho.html" class="cart-box" id="cart-btn" title="Ver Pedido">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#fff" viewBox="0 0 16 16">
+        <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+       </svg>
+       <span class="cart-count" id="cart-count">0</span>
+    </a> 
+
+</header>
+
+    <main class="container">
+        <div class="tech-circle">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+        </div>
+
+        <div class="list">
+            <!-- Slide 01 -->
+            <div class="item active">
+                <div class="product-img"> <!-- CORRIGIDO: era img-product -->
+                    <img src="./img/IMG-Slide01-removebg-preview.png" alt="Smash Gold">
+                </div>
+
+                <div class="content">
+                    <p class="product-tag">Mais Pedidos</p>
+                    <p class="product-name">SMASH GOLD</p>
+                    <p class="description">Pão de brioche tostado na manteiga, dois smash burgers de 100g com crosta
+                        caramelizada, queijo cheddar derretido, bacon crocante, cebola caramelizada e molho secreto.</p> <!-- CORRIGIDO: era descript -->
+
+                    <p class="price">R$ 34,90</p> <!-- CORRIGIDO: era prince -->
+                    <button class="btn">Adicionar ao Pedido</button>
+                </div>
+            </div>
+
+            <!-- Slide 02 -->
+            <div class="item">
+                <div class="product-img">
+                    <img src="./img/IMG-Slide02-removebg-preview.png" alt="Crispy Honey">
+                </div>
+
+                <div class="content">
+                    <p class="product-tag">Edição Limitada</p>
+                    <p class="product-name">CRISPY HONEY</p>
+                    <p class="description">Sobrecoxa de frango empanada ultra crocante, glaceada no mel picante da casa,
+                        salada coleslaw cremosa e picles artesanais no pão brioche selado.
+                    </p>
+                    <p class="price">R$ 32,90</p>
+                    <button class="btn">Adicionar ao Pedido</button>
+                </div>
+            </div>
+
+            <!-- Slide 03 -->
+            <div class="item">
+                <div class="product-img">
+                    <img src="./img/IMG-Slide03-removebg-preview.png" alt="Monster BBQ">
+                </div>
+
+                <div class="content">
+                    <p class="product-tag">Feito na Brasa</p>
+                    <p class="product-name">MONSTER BBQ</p>
+                    <p class="description">Triplo smash burger defumado, queijo gouda maçaricado, bacon em tiras,
+                        onion rings crocantes e molho barbecue artesanal no pão brioche escuro.
+                    </p>
+                    <p class="price">R$ 42,90</p>
+                    <button class="btn">Adicionar ao Pedido</button>
+                </div>
+            </div>
+        </div> <!-- REMOVIDO o </div> extra que havia aqui -->
+
+        <div class="arrows">
+            <button class="arrow-btn" id="prev">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#fff"
+                    class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+                    <path
+                        d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z" />
+                </svg>
+            </button>
+
+            <button class="arrow-btn" id="next">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#fff"
+                    class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                    <path
+                        d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z" />
+                </svg>
+            </button>
+        </div>
+
+        <div class="indicators">
+            <div class="numbers">01</div>
+            <div class="dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div> <!-- REMOVIDO o </div> extra que havia aqui -->
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

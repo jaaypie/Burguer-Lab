@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burguer Lab | Destaques da Casa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="destaques.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">BURGUER LAB <span>ARTESANAL</span></a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+                <li><a href="combos.html">Combos</a></li>
+                <li><a href="bebidas.html">Bebidas</a></li>
+                <li><a href="destaques.html" class="active-link">Destaques</a></li>
+            </ul>
+        </nav>
+
+        <a href="carrinho.html" class="cart-box" title="Ver Pedido">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="#fff" viewBox="0 0 16 16">
+                <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+            </svg>
+            <span class="cart-count" id="cart-count">0</span>
+        </a>
+    </header>
+
+    <main class="highlights-container">
+        <!-- Banner Principal: Campeão de Vendas -->
+        <section class="hero-highlight">
+            <div class="hero-text">
+                <span class="hero-badge">★ #1 MAIS PEDIDO DO MÊS</span>
+                <h1>SMASH GOLD</h1>
+                <p>O favorito absoluto do laboratório: pão de brioche tostado na manteiga, dois smash burgers de 100g com crosta caramelizada, queijo cheddar derretido, bacon crocante, cebola caramelizada e molho secreto.</p>
+                
+                <div class="hero-actions">
+                    <span class="hero-price">R$ 34,90</span>
+                    <button class="btn-primary" id="hero-add-btn">Adicionar ao Pedido</button>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="glow-circle"></div>
+                <img src="./img/IMG-Slide01-removebg-preview.png" alt="Smash Gold Destaque">
+            </div>
+        </section>
+
+        <!-- Seção: Seleção do Chef / Mais Pedidos -->
+        <section class="section-header">
+            <h2>SELEÇÃO DO LABORATÓRIO</h2>
+            <p>Os lanches e combos mais bem avaliados pelos nossos clientes nesta semana.</p>
+        </section>
+
+        <section id="highlights-grid" class="highlights-grid">
+            <!-- Os cards em destaque serão inseridos aqui pelo destaques.js -->
+        </section>
+    </main>
+
+    <script src="destaques.js"></script>
+</body>
+</html>
